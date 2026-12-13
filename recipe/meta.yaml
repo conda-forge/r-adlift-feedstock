@@ -3,7 +3,7 @@
 
 package:
   name: r-adlift
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 76a304beae512f39e9496d6849e7ce570c1204dae18a5efd9778e8921d30bb32
 
 build:
-  number: 1
+  number: 2
   rpaths:
     - lib/R/lib/
     - lib/
